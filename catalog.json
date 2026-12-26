@@ -1,4 +1,14 @@
 [
-  {"id": "default", "name": "奶娃", "version": "1.0.0", "url": "https://raw.githubusercontent.com/WQ9527FDT/-/main/packs/naiwa.petpack"},
-  {"id": "naiba", "name": "奶霸", "version": "1.0.0", "url": "https://raw.githubusercontent.com/WQ9527FDT/-/main/packs/naiba.petpack"}
+  {
+    "id": "default",
+    "name": "奶娃",
+    "version": "1.0.2",
+    "url": "https://raw.githubusercontent.com/WQ9527FDT/-/main/packs/naiwa.petpack"
+  },
+  {
+    "id": "naiba",
+    "name": "奶霸",
+    "version": "1.0.0",
+    "url": "https://raw.githubusercontent.com/WQ9527FDT/-/main/packs/naiba.petpack"
+  }
 ]
