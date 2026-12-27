@@ -16,5 +16,11 @@
     "name": "奶铁",
     "version": "1.0.7",
     "url": "https://raw.githubusercontent.com/WQ9527FDT/-/main/packs/naitie.petpack"
+  },
+  {
+    "id": "naiguan",
+    "name": "奶大人",
+    "version": "1.0.0",
+    "url": "https://raw.githubusercontent.com/WQ9527FDT/-/main/packs/naiguan.petpack"
   }
 ]
